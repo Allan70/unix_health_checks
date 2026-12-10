@@ -1,0 +1,10 @@
+[Unit]
+Description=CresOS health check daemon
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/crescosd --foreground
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
